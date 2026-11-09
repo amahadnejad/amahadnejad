@@ -1,25 +1,66 @@
-# 💫 About Me:
-👋 Hi, I’m Amirhossein Ahadnejad<br>👀 I’m interested in Python Development<br>🌱 I’m currently learning Advanced Django
+Hi there, I'm Amirhossein Ahadnejad 👋
 
+🐍 Python Developer | Django Enthusiast
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/amirahadnejad) 
+Passionate about building web applications with Python and Django.
+Always learning, building, and improving my backend development skills.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=amahadnejad&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=amahadnejad&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=amahadnejad&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+---
 
+🚀 About Me
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=amahadnejad&theme=dracula&no-frame=false&no-bg=true&margin-w=4)
+- 🔭 Working on Python & Django projects
+- 🌱 Learning advanced Python and backend development
+- 💻 Building real-world applications
+- 🎯 Working towards becoming a professional Backend Developer
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=amahadnejad&limit=5&theme=shadow_red&combine_all_yearly_contributions=true)
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+🛠️ Tech Stack
+
+Languages & Frameworks
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</p>Tools & Technologies
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+</p>---
+
+📌 Featured Projects
+
+📚 BookStore
+
+A Django-based online bookstore project.
+
+🐍 PyForge
+
+A hands-on Python learning journey focused on practical programming.
+
+---
+
+📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=amahadnejad&show_icons=true&theme=tokyonight&hide_border=true" />
+</p><p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amahadnejad&layout=compact&theme=tokyonight&hide_border=true" />
+</p>---
+
+💡 My Philosophy
+
+«"Great developers are built through curiosity, consistency, and practice."»
+
+---
+
+<p align="center">
+<img src="https://img.shields.io/badge/Always-Learning-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Keep-Building-green?style=for-the-badge" />
+</p>⭐ Thanks for visiting my profile!
